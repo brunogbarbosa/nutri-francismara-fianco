@@ -2,17 +2,13 @@ export const site = {
   name: "Francismara Fianco",
   profession: "Nutricionista",
   title: "Francismara Fianco | Nutricionista em Vitória/ES",
-  // TODO: confirmar o WhatsApp de agendamento com a Francismara. O link público da
-  // bio do Instagram é um agregador (bio.site) e o número não estava exposto
-  // nas fontes públicas consultadas; não inventar número. Ao confirmar,
-  // preencha `phone` (formato internacional, só dígitos) e `displayPhone`.
-  phone: "",
-  displayPhone: "Link de contato da bio",
-  contactUrl: "http://bio.site/francismarafianco",
+  phone: "5527999514131",
+  displayPhone: "+55 (27) 99951-4131",
+  contactUrl: "https://wa.me/5527999514131",
   instagram: "https://www.instagram.com/francismarafianco/",
   instagramHandle: "@francismarafianco",
   description:
-    "Francismara Fianco, nutricionista em Vitória/ES, pós-graduada em Nutrição Clínica Funcional (VP). Emagrecimento sem terrorismo nutricional, com atendimento personalizado. Agendamento pelo link de contato.",
+    "Francismara Fianco, nutricionista em Vitória/ES, pós-graduada em Nutrição Clínica Funcional (VP). Emagrecimento sem terrorismo nutricional, com atendimento personalizado. Agendamento pelo WhatsApp.",
 };
 
 export function whatsappLink(

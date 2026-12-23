@@ -30,15 +30,11 @@ async function ensureInternalAndContactLinks(page) {
     }
     const target = new URL(href);
     if (target.hostname === "wa.me") {
-      // TODO: quando o WhatsApp for confirmado em lib/site.ts, fixe o número aqui.
+      assert.equal(target.pathname, "/5527999514131", href);
       assert.match(target.searchParams.get("text"), /Francismara/);
       continue;
     }
-    assert.ok(
-      href === "https://www.instagram.com/francismarafianco/" ||
-        href === "http://bio.site/francismarafianco",
-      href,
-    );
+    assert.equal(href, "https://www.instagram.com/francismarafianco/", href);
   }
 }
 
